@@ -1,0 +1,41 @@
+import { W as Wt } from './head.CzLv2T1E.mjs';
+import { S as Se } from './head.C8E7gHvF.mjs';
+import { a as ao } from '../virtual/entry.mjs';
+import { defineComponent, unref, mergeProps, useSSRContext } from 'vue';
+import { ssrRenderAttrs, ssrRenderComponent, ssrRenderSlot } from 'vue/server-renderer';
+import './svgIcon.Q9kkkO99.mjs';
+import './arrays.B3FkozNs.mjs';
+import './useRegister.WZi81elc.mjs';
+import './web.MDlOjroz.mjs';
+import './router-config.BgmR2txN.mjs';
+import 'lodash-unified';
+import 'node:module';
+import 'node:buffer';
+import 'node:http';
+import 'node:https';
+import 'node:zlib';
+import 'node:stream';
+import 'node:util';
+import 'node:url';
+import 'node:net';
+import 'node:fs';
+import 'node:path';
+import '../_/nitro.mjs';
+import 'node:events';
+import 'consola';
+import 'vue-router';
+import 'nuxtseo-shared/utils';
+import 'node:crypto';
+import 'unhead/server';
+import 'unhead/utils';
+import 'unhead/plugins';
+import 'nostics';
+import 'vue-bundle-renderer/runtime';
+import 'unhead/legacy';
+import 'ipx';
+import 'pinia';
+
+var r=defineComponent({__name:"header",__ssrInlineRender:true,setup(l){const{isMobile:n}=ao();return (t,e,o,a)=>{const f=Wt,c=Se;unref(n)?(e(`<div${ssrRenderAttrs(mergeProps({class:"mobile-layout"},a))}>`),e(ssrRenderComponent(f,null,null,o)),e('<main class="h5-container">'),ssrRenderSlot(t.$slots,"default",{},null,e,o),e("</main></div>")):(e(`<div${ssrRenderAttrs(mergeProps({class:"default-layout"},a))}>`),e(ssrRenderComponent(c,null,null,o)),e('<main class="pc-container">'),ssrRenderSlot(t.$slots,"default",{},null,e,o),e("</main></div>"));}}}),u=r.setup;r.setup=(l,n)=>{const t=useSSRContext();return (t.modules||(t.modules=new Set)).add("layouts/header.vue"),u?u(l,n):void 0};var H=r;
+
+export { H as default };
+//# sourceMappingURL=header.CDGRu0tl.mjs.map

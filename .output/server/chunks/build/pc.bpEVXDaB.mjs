@@ -1,0 +1,42 @@
+import { S as Se } from './head.C8E7gHvF.mjs';
+import w$1 from './customer-service.C_2uAafC.mjs';
+import ea from './foot.CawFuDvj.mjs';
+import { r as ro } from '../virtual/entry.mjs';
+import { mergeProps, useSSRContext } from 'vue';
+import { ssrRenderAttrs, ssrRenderComponent, ssrRenderSlot } from 'vue/server-renderer';
+import './svgIcon.Q9kkkO99.mjs';
+import './useRegister.WZi81elc.mjs';
+import './web.MDlOjroz.mjs';
+import './router-config.BgmR2txN.mjs';
+import './router-footer.5ugjnBrt.mjs';
+import 'node:module';
+import 'node:buffer';
+import 'node:http';
+import 'node:https';
+import 'node:zlib';
+import 'node:stream';
+import 'node:util';
+import 'node:url';
+import 'node:net';
+import 'node:fs';
+import 'node:path';
+import '../_/nitro.mjs';
+import 'node:events';
+import 'consola';
+import 'vue-router';
+import 'nuxtseo-shared/utils';
+import 'node:crypto';
+import 'unhead/server';
+import 'unhead/utils';
+import 'unhead/plugins';
+import 'nostics';
+import 'vue-bundle-renderer/runtime';
+import 'unhead/legacy';
+import 'ipx';
+import 'lodash-unified';
+import 'pinia';
+
+var n={};function C(t,e,o,l){const m=Se,a=w$1,c=ea;e(`<div${ssrRenderAttrs(mergeProps({class:"default-layout"},l))}>`),e(ssrRenderComponent(m,null,null,o)),e('<main class="pc-container">'),ssrRenderSlot(t.$slots,"default",{},null,e,o),e("</main>"),e(ssrRenderComponent(a,null,null,o)),e(ssrRenderComponent(c,null,null,o)),e("</div>");}var s=n.setup;n.setup=(t,e)=>{const o=useSSRContext();return (o.modules||(o.modules=new Set)).add("layouts/pc.vue"),s?s(t,e):void 0};var w=ro(n,[["ssrRender",C]]);
+
+export { w as default };
+//# sourceMappingURL=pc.bpEVXDaB.mjs.map

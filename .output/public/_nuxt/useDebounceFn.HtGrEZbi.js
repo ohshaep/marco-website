@@ -1,0 +1,1 @@
+import{ht as n}from"./runtime-core.esm-bundler.DTTymcwH.js";function m(i,u=300,r={}){let e=null,t=!0;const l=(...o)=>{if(e&&clearTimeout(e),r.immediate&&t)return t=!1,i(...o);e=setTimeout(()=>{i(...o),e=null,t=!0},u)};return n(()=>{e&&clearTimeout(e)}),l}export{m as t};

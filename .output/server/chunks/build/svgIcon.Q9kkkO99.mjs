@@ -1,0 +1,7 @@
+import { defineComponent, computed, ref, watch, mergeProps, useSSRContext } from 'vue';
+import { ssrRenderAttrs } from 'vue/server-renderer';
+
+var c=new Map;function h(t){const e=c.get(t);if(e)return e;const s=(async()=>{const r=await fetch(`/svg/${t}.svg`);if(!r.ok)throw new Error(`加载 SVG 失败: ${r.status} ${r.statusText}`);const a=await r.text(),i=new DOMParser().parseFromString(a,"image/svg+xml").querySelector("svg");if(!i)throw new Error(`SVG 文件无效: /svg/${t}.svg`);return {viewBox:i.getAttribute("viewBox")||"",content:i.innerHTML}})();return c.set(t,s),s.catch(()=>{c.get(t)===s&&c.delete(t);}),s}var u=defineComponent({name:"SvgIcon",__name:"index",__ssrInlineRender:true,props:{domId:{},name:{},size:{default:"16rem"},color:{default:"inherit"},svgContent:{}},setup(t){const e=t,s=computed(()=>{let o=e.size,n=e.size;if(/\s/.test(e.size)){const v=e.size.split(" ");n=v[0],o=v[1];}return {width:n,height:o,color:e.color}}),r=ref(""),a=ref("");async function i(){const o=e.name;try{const n=await h(o);if(e.name!==o)return;a.value=n.viewBox,r.value=n.content;}catch(n){console.error("加载 SVG 失败:",n);}}return watch(()=>e.name,()=>{i();}),(o,n,v,l)=>{n(`<svg${ssrRenderAttrs(mergeProps({id:t.domId,class:"iconfont",style:s.value,viewBox:a.value||void 0,"aria-hidden":"true"},l))}>${r.value??""}</svg>`);}}}),d=u.setup;u.setup=(t,e)=>{const s=useSSRContext();return (s.modules||(s.modules=new Set)).add("components/svgIcon/index.vue"),d?d(t,e):void 0};var I=Object.assign(u,{__name:"SvgIcon"});
+
+export { I };
+//# sourceMappingURL=svgIcon.Q9kkkO99.mjs.map

@@ -1,0 +1,111 @@
+:root {
+  font-size: calc(100vw / 1920);
+}
+body {
+  line-height: 1.4;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.4;
+}
+p {
+  font-weight: 400;
+}
+.w1200 {
+  width: 1200rem;
+  margin: 0 auto;
+}
+
+.banner-title {
+  font-size: 60rem;
+  color: #040e2c;
+  line-height: 1.4;
+  font-weight: 600;
+}
+.banner-subtitle {
+  font-size: 20rem;
+  color: #4f566b;
+  line-height: 1.4;
+  font-weight: 400;
+  opacity: 0.7;
+  font-family: PingFang SC-Regular;
+}
+.h2 {
+  font-weight: 600;
+  font-size: 40rem;
+  color: #190901;
+  line-height: 1.4;
+}
+.h3 {
+  font-size: 16rem;
+  font-weight: 400;
+  font-family: PingFang SC-Regular;
+  color: #190901;
+  opacity: 0.7;
+  line-height: 22rem;
+}
+.h4 {
+  font-size: 20rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+body .el-pagination {
+  margin-top: 50rem;
+  display: flex;
+  justify-content: center;
+  --el-text-color-regular: #333;
+  --el-pagination-button-width: 30rem;
+  --el-pagination-button-height: 30rem;
+  --el-pagination-font-size: 14rem;
+  font-size: 14rem;
+}
+
+body .el-pagination .el-select__wrapper {
+  background-color: transparent;
+  box-shadow: 0 0 0 1px #6b6170 inset;
+  text-align: center;
+  min-height: 30rem;
+  font-size: 14rem;
+  padding: 4rem 0;
+}
+
+body .el-pagination .btn-prev .el-icon,
+body .el-pagination .btn-next .el-icon {
+  font-size: 14rem;
+}
+
+body .el-pagination .el-select__suffix {
+  display: none;
+}
+
+body .el-pagination.is-background .btn-prev,
+body .el-pagination.is-background .btn-next,
+body .el-pagination.is-background .el-pager li {
+  background-color: transparent;
+  border: 1px solid #6b6170;
+  border-radius: 4rem;
+  color: #333;
+}
+
+body .el-pagination.is-background .el-pager li.is-active {
+  background: #00245e;
+  color: #fff;
+  font-weight: 400;
+  border-color: #00245e;
+}
+.el-pagination .el-pagination__sizes .el-select {
+  width: 90rem;
+}
+.el-message{
+  font-size: 16rem;
+  padding: 11rem 15rem !important;
+  border-radius: 8rem !important;
+}
+.el-message .el-message__content{
+  font-size: 16rem;
+}

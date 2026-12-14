@@ -1,0 +1,41 @@
+import { r as ro, W as Wa, H as He, i as ie, w as we, e as Wt, F as Fe } from '../virtual/entry.mjs';
+import { I } from './svgIcon.Q9kkkO99.mjs';
+import { I as It, T as Tt } from './head.CzLv2T1E.mjs';
+import { A } from './web.MDlOjroz.mjs';
+import { o } from './router-footer.5ugjnBrt.mjs';
+import { defineComponent, withAsyncContext, ref, computed, watch, mergeProps, unref, isRef, withCtx, createTextVNode, toDisplayString, openBlock, createBlock, Fragment, renderList, createVNode, useSSRContext } from 'vue';
+import { ssrRenderAttrs, ssrRenderComponent, ssrInterpolate, ssrRenderList } from 'vue/server-renderer';
+import 'node:module';
+import 'node:buffer';
+import 'node:http';
+import 'node:https';
+import 'node:zlib';
+import 'node:stream';
+import 'node:util';
+import 'node:url';
+import 'node:net';
+import 'node:fs';
+import 'node:path';
+import '../_/nitro.mjs';
+import 'node:events';
+import 'consola';
+import 'vue-router';
+import 'nuxtseo-shared/utils';
+import 'node:crypto';
+import 'unhead/server';
+import 'unhead/utils';
+import 'unhead/plugins';
+import 'nostics';
+import 'vue-bundle-renderer/runtime';
+import 'unhead/legacy';
+import 'ipx';
+import 'lodash-unified';
+import 'pinia';
+import './arrays.B3FkozNs.mjs';
+import './useRegister.WZi81elc.mjs';
+import './router-config.BgmR2txN.mjs';
+
+var L=defineComponent({name:"FrameMobileFooter",__name:"foot",__ssrInlineRender:true,async setup(R){let u,_;const{routesList:O}=o(),I$1=Wa(),{t:e,locale:S}=He(),P=ie(),{data:V}=([u,_]=withAsyncContext(async()=>we(`academy-${S.value}-aa`,async()=>(await A()).data||[{}],{watch:[S]})),u=await u,_(),u),k=ref("");function h(d){return d.path?d.meta?.isExternal?d.path:I$1(d.path):"#"}const z=computed(()=>O.value.map(d=>{if(d.name==="academy"){const t=JSON.parse(JSON.stringify(d)),n=V.value.map(p=>({path:I$1(`/academy/${p.code}/${p.investmentClass[0].code}`),name:`academy${p.code}`,meta:{title:p.name}}));return t.children.splice(1,0,...n),t}return d}));return watch(()=>P.fullPath,()=>{k.value="";}),(d,t,n,p)=>{const K=Wt,c=I,T=It,N=Tt,E=Fe;t(`<footer${ssrRenderAttrs(mergeProps({class:"w-full"},p))} data-v-6216f653><div class="footer-container w375" data-v-6216f653><div class="footer-logo" data-v-6216f653>`),t(ssrRenderComponent(K,{alt:unref(e)("alt.macro"),loading:"lazy",decoding:"async",src:"https://jyweb.hdbtkj.com/web/macro/h5-logo.webp"},null,n)),t(`</div><div class="footer-list" data-v-6216f653><div class="footer-item" data-v-6216f653>${ssrInterpolate(unref(e)("navbar.serverEmail"))}</div><div class="footer-item" data-v-6216f653>${ssrInterpolate(unref(e)("navbar.webEmail"))}</div></div><div class="footer-media" data-v-6216f653><div class="footer-media-list" data-v-6216f653><a href="https://www.douyin.com/user/MS4wLjABAAAABR_A3owltT-bx7vtMrms1Mhy6vmBtqdB3eLZK1_-knOdBXfo-ypAQYETQi5KfNLY?from_tab_name=main" target="_blank" data-v-6216f653>`),t(ssrRenderComponent(c,{name:"tiktok",size:"24rem"},null,n)),t('</a><a href="https://www.facebook.com/p/%E6%97%BA%E6%97%BA%E9%87%91%E6%A5%AD-61583252661008/" target="_blank" data-v-6216f653>'),t(ssrRenderComponent(c,{name:"facebook",size:"24rem"},null,n)),t('</a><a href="https://www.instagram.com/wwjy_vip/" target="_blank" data-v-6216f653>'),t(ssrRenderComponent(c,{name:"phone",size:"24rem"},null,n)),t('</a><a href="https://xhslink.com/m/7oChLKJwUJl" target="_blank" data-v-6216f653>'),t(ssrRenderComponent(c,{name:"rednote",size:"24rem"},null,n)),t('</a><a href="https://weibo.com/u/8233625455" target="_blank" data-v-6216f653>'),t(ssrRenderComponent(c,{name:"weibo",size:"24rem"},null,n)),t('</a><a href="https://v.kuaishou.com/f/YeGbcBy42" target="_blank" data-v-6216f653>'),t(ssrRenderComponent(c,{name:"kwai",size:"24rem"},null,n)),t('</a><a href="https://www.youtube.com/@%E6%97%BA%E6%97%BA%E9%87%91%E4%B8%9A/shorts" target="_blank" data-v-6216f653>'),t(ssrRenderComponent(c,{name:"youtube",size:"24rem"},null,n)),t('</a></div></div><div class="footer-nav" data-v-6216f653>'),t(ssrRenderComponent(T,{modelValue:unref(k),"onUpdate:modelValue":j=>isRef(k)?k.value=j:null},{default:withCtx((j,$,Y,Q)=>{if($)$("<!--[-->"),ssrRenderList(unref(z),(s,w)=>{$(ssrRenderComponent(N,{key:s.path||s.name||w,title:s.meta.title,name:String(w)},{default:withCtx((A,o,U,F)=>{if(o)o("<!--[-->"),ssrRenderList(s.children,y=>{o("<!--[--><!--[-->"),ssrRenderList(y.children,m=>{o(`<div class="footer-nav-item" data-v-6216f653${F}>`),o(ssrRenderComponent(E,{to:h(m)},{default:withCtx((pt,M,bt,_t)=>{if(M)M(`${ssrInterpolate(m.meta.title)}`);else return [createTextVNode(toDisplayString(m.meta.title),1)]}),_:2},U,F)),o("</div>");}),o("<!--]--><!--]-->");}),o("<!--]-->");else return [(openBlock(true),createBlock(Fragment,null,renderList(s.children,y=>(openBlock(),createBlock(Fragment,{key:y.path||y.name},[(openBlock(true),createBlock(Fragment,null,renderList(y.children,m=>(openBlock(),createBlock("div",{key:m.path||m.name,class:"footer-nav-item"},[createVNode(E,{to:h(m)},{default:withCtx(()=>[createTextVNode(toDisplayString(m.meta.title),1)]),_:2},1032,["to"])]))),128))],64))),128))]}),_:2},Y,Q));}),$("<!--]-->");else return [(openBlock(true),createBlock(Fragment,null,renderList(unref(z),(s,w)=>(openBlock(),createBlock(N,{key:s.path||s.name||w,title:s.meta.title,name:String(w)},{default:withCtx(()=>[(openBlock(true),createBlock(Fragment,null,renderList(s.children,A=>(openBlock(),createBlock(Fragment,{key:A.path||A.name},[(openBlock(true),createBlock(Fragment,null,renderList(A.children,o=>(openBlock(),createBlock("div",{key:o.path||o.name,class:"footer-nav-item"},[createVNode(E,{to:h(o)},{default:withCtx(()=>[createTextVNode(toDisplayString(o.meta.title),1)]),_:2},1032,["to"])]))),128))],64))),128))]),_:2},1032,["title","name"]))),128))]}),_:1},n)),t(`</div><div class="footer-tip" data-v-6216f653><p data-v-6216f653>${ssrInterpolate(unref(e)("navbar.footer1"))} <span data-v-6216f653>${ssrInterpolate(unref(e)("navbar.footer2"))}</span> ${ssrInterpolate(unref(e)("navbar.footer3"))}</p><p data-v-6216f653>${ssrInterpolate(unref(e)("navbar.footer4"))} <br data-v-6216f653><br data-v-6216f653> ${ssrInterpolate(unref(e)("navbar.footer5"))} <br data-v-6216f653><br data-v-6216f653> ${ssrInterpolate(unref(e)("navbar.footer6"))} <br data-v-6216f653><br data-v-6216f653> ${ssrInterpolate(unref(e)("navbar.footer7"))}</p><p data-v-6216f653>${ssrInterpolate(unref(e)("navbar.footer8"))}</p><p data-v-6216f653>${ssrInterpolate(unref(e)("navbar.footer9"))}</p></div><div class="footer-filing" data-v-6216f653><div data-v-6216f653><span data-v-6216f653>${ssrInterpolate(unref(e)("navbar.copyRight"))}</span></div></div></div></footer>`);}}}),J=L.setup;L.setup=(R,u)=>{const _=useSSRContext();return (_.modules||(_.modules=new Set)).add("components/frame/mobile/foot.vue"),J?J(R,u):void 0};var Lt=Object.assign(ro(L,[["__scopeId","data-v-6216f653"]]),{__name:"FrameMobileFoot"});
+
+export { Lt as default };
+//# sourceMappingURL=foot.DlB1O6Dh.mjs.map

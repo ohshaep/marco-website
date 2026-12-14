@@ -1,0 +1,1 @@
+import{a as r,c as _}from"#entry";import{Et as c,K as e,S as l,V as o,p as s}from"./runtime-core.esm-bundler.DTTymcwH.js";var p=l({__name:"index",setup(m){const{isMobile:a}=r(),{t:u}=_();return(i,f)=>{const t=e("LazyMobileClassroom"),n=e("LazyPcClassroom");return c(a)?(o(),s(t,{key:0})):(o(),s(n,{key:1}))}}}),v=p;export{v as default};
