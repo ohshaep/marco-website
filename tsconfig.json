@@ -1,0 +1,20 @@
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./app/*"],
+      "~/*": ["./app/*"],
+      "@assets/*": ["./app/assets/*"],
+      "@components/*": ["./app/components/*"],
+      "@composables/*": ["./app/composables/*"],
+      "@utils/*": ["./app/utils/*"],
+      "@types/*": ["./app/types/*"],
+      "@pages/*": ["./app/pages/*"],
+      "@layouts/*": ["./app/layouts/*"],
+      "@stores/*": ["./app/stores/*"],
+      "@styles/*": ["./app/styles/*"]
+    },
+    "strict": false,
+    "noImplicitAny": false
+  }
+}

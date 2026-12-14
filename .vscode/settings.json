@@ -1,0 +1,23 @@
+{
+  "editor.formatOnSave": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always"
+  },
+  "eslint.validate": [
+    "javascript",
+    "typescript",
+    "vue"
+  ],
+  "i18n-ally.localesPaths": ["i18n/locales"],
+  "cSpell.words": ["Nuxt"],
+  "i18n-ally.sourceLanguage": "zh-CN",
+  "i18n-ally.displayLanguage": "zh-CN",
+  "i18n-ally.keystyle": "nested",
+  "i18n-ally.extract.ignoredByFiles": {
+    "app\\components\\pc\\home.vue": ["04/01 00:00-04/30 24:00"]
+  },
+  "i18n-ally.extract.ignored": [
+    "04/01 00:00-04/30 24:00"
+  ],
+  "liveServer.settings.port": 5501
+}

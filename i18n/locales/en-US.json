@@ -1,0 +1,1073 @@
+{
+  "chart": {
+    "actual": "Actual",
+    "forecast": "Forecast"
+  },
+  "router": {
+    "home": "Home",
+    "academy": "Macro Guide",
+    "academy-support": "Trading Support",
+    "academy-video": "Video Tutorials",
+    "help": "Help Center",
+    "anti-fraud": "Anti-Fraud Guide",
+    "download": "Trading Platforms",
+    "mt5": "MT5 Download",
+    "app": "APP Download",
+    "market": "Market News",
+    "calendar": "Economic Calendar",
+    "new": "Industry News",
+    "flash": "Live News",
+    "opinion": "Exclusive Insights",
+    "fomc": "FOMC Meeting",
+    "nfp": "Non-Farm Payrolls",
+    "promo": "Hot Promotions",
+    "invite": "Refer a Friend",
+    "vip": "VIP Center",
+    "bonus": "200% Deposit Bonus",
+    "about": "About Us",
+    "award-shonors": "Awards & Honors",
+    "notice": "Notices & Announcements",
+    "agreement": "Agreements & Disclosures",
+    "contact": "Contact Us",
+    "market-a": "Market Quotes",
+    "market-signal": "Signal Tools",
+    "analyze": "Global Analysts",
+    "flash-a": "Market Updates",
+    "promo-a": "Promotions",
+    "notice-a": "Group Announcements",
+    "fomcReport": "Federal Reserve Special Report",
+    "nfpReport": "Non farm special report",
+    "macroSchool": "Macro School"
+  },
+  "navbar": {
+    "register": "Register",
+    "serverEmail": "Customer Service: cs{'@'}macromkts.com",
+    "webEmail": "Official Email: support{'@'}macromkts.com",
+    "footer1": "Risk Warning: Before deciding to trade, you should carefully consider your investment objectives, level of experience, and risk appetite. You may lose some or all of your initial investment. Please ensure you fully understand the risks involved and carefully consider your risk tolerance. If necessary, seek independent professional advice. For details, please read our",
+    "footer2": "Risk Disclosure",
+    "footer3": ". Trading over the Internet carries inherent risks, including but not limited to hardware, software, or network connection issues. Macro is not liable for communication failures, interruptions, or delays that may occur during internet trading.",
+    "footer4": "MACRO MARKETS SOLUTIONS LTD is authorized and regulated by the Seychelles Financial Services Authority (FSA) for a derivatives trading license (EP). Registered address: Office C4-R6, Second Floor, Xvision House, Providence Estate, Mahe, Seychelles",
+    "footer5": "MACRO GLOBAL MARKETS PTY LTD is authorized and regulated by the Australian Securities and Investments Commission (ASIC) with a full market maker (MM) license, regulatory license number: 363972. Registered address: SE 3002 L 30 25 BLIGH ST SYDNEY NSW 2000.",
+    "footer6": "MACRO MARKETS SOLUTIONS LTD is authorized and regulated by the Hong Kong Gold and Silver Exchange (HKGX) for a precious metals trading license (AGN) (Type AA regulatory license number: 229).",
+    "footer7": "MACRO GLOBAL MARKETS NZ is authorized and regulated by the New Zealand Financial Service Providers Register (FSPR) with a general financial license (GF), regulatory license number: 1010807.",
+    "footer8": "The information on this website is not directed at residents of the United States, Iran, or North Korea, nor is it intended for distribution to, or use by, any person in any country or jurisdiction where such distribution or use would be contrary to local law or regulation.",
+    "footer9": "If local laws and regulations prohibit the use of this website and its services, Macro will not provide the relevant website and services to any individual in such country or region. When accessing this website from a country/region where usage permissions are unclear or restricted, users are responsible for ensuring that any use of the website or services complies with local laws or regulations. Macro does not guarantee that the information on its website is appropriate or available for use in all jurisdictions.",
+    "copyRight": "COPYRIGHT({'@'})2012-2026 Macro. All rights reserved.",
+    "cookie": "This website uses cookies to ensure you get the best experience on our website. We use cookies to enable normal navigation and functionality, as well as for statistical and analytical purposes. You can manage your cookie preferences at any time through 'Cookie Settings'. Please configure your 'Cookie Settings' before continuing. For more information, please read our",
+    "cookie1": "Cookie Policy."
+  },
+  "component": {
+    "register": {
+      "title": "Welcome to Macro",
+      "benefit": "Register and receive $100 to help you initiate global transactions",
+      "emailTab": "Register with Email",
+      "phoneTab": "Register with Phone",
+      "documentCountry": "Document Issuing Region",
+      "residenceCountry": "Country of Residence",
+      "documentCountryPlaceholder": "Select the nationality/region shown on your document",
+      "residenceCountryPlaceholder": "Select your country of residence",
+      "email": "Email",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "code": "Verification Code",
+      "codePlaceholder": "Enter the verification code",
+      "getCode": "Get Code",
+      "password": "Password",
+      "passwordPlaceholder": "Set an 8–12 character password with uppercase, lowercase letters and numbers",
+      "inviteCode": "Invitation Code (Optional)",
+      "invitePlaceholder": "Enter invitation code",
+      "agreePrefix": "I have read and agree",
+      "terms": "User Agreement",
+      "and": "and",
+      "privacy": "Privacy Policy",
+      "createAccount": "Create Account",
+      "socialDivider": "Or continue with",
+      "googleLogin": "Sign in with Google",
+      "appleLogin": "Sign in with Apple",
+      "successTitle": "Account Created Successfully!",
+      "successDescription": "The Macro mobile app is undergoing a major upgrade. We will notify you by email or SMS as soon as it becomes available.",
+      "acknowledge": "Got It",
+      "tip": "Notice",
+      "frequencyWarning": "Verification codes are being requested too frequently. Please try again in one hour.",
+      "close": "Close",
+      "codeSent": "Verification code sent",
+      "emailCodeSent": "Email verification code sent",
+      "codeSendFailed": "Failed to send the verification code. Please try again later.",
+      "captchaFailed": "Captcha verification failed:",
+      "countries": {
+        "cn": "China",
+        "hk": "Hong Kong, China",
+        "mo": "Macau, China",
+        "tw": "Taiwan, China",
+        "us": "United States",
+        "uk": "United Kingdom",
+        "sg": "Singapore"
+      },
+      "validation": {
+        "country": "Please select a country or region",
+        "emailRequired": "Please enter your email",
+        "emailInvalid": "Please enter a valid email address",
+        "phoneRequired": "Please enter your phone number",
+        "phoneInvalid": "Please enter a valid phone number",
+        "code": "Please enter the verification code",
+        "passwordRequired": "Please set a password",
+        "passwordLength": "Password length must be 8–12 characters",
+        "passwordPattern": "Password must contain uppercase and lowercase letters and numbers"
+      }
+    },
+    "pagination": {
+      "navigation": "Pagination",
+      "total": "{total} items total",
+      "perPage": "{size} bar/page",
+      "goTo": "Go to",
+      "page": "page",
+      "previous": "Previous page",
+      "next": "Next page",
+      "pageNumber": "Page {page}"
+    }
+  },
+  "home": {
+    "section1": {
+      "title": "Macro - One-stop\nTrading Platform",
+      "description": "Start a secure and efficient trading journey. Forex, cryptocurrencies, energy, precious metals, and indices—global markets at your fingertips.",
+      "openAccount": "Open Account",
+      "registeredUsers": "Registered Users",
+      "orders": "Orders",
+      "totalTradingVolume": "Total Trading Volume"
+    },
+    "section2": {
+      "title": "Popular Trading Products",
+      "marketHotList": "Market Hot List",
+      "searchPlaceholder": "Input product name or code",
+      "search": "Search",
+      "table": {
+        "product": "Product",
+        "buy": "Buy",
+        "sell": "Sell",
+        "market": "Market",
+        "change": "Change"
+      },
+      "h5marketHotList": "Trading Hot List"
+    },
+    "section3": {
+      "title": "More Benefits to Support You",
+      "newcomer": {
+        "title": "Newcomer Rewards",
+        "description": "Receive demo credit and deposit coupons when you register and take your first step in trading"
+      },
+      "reward": {
+        "title": "Trading Rebates",
+        "description": "Earn rebates on every trade; the more you trade, the greater the rebate"
+      },
+      "invite": {
+        "title": "Refer-a-Friend Rewards",
+        "description": "Invite more friends to earn more rewards; both you and your friends share the benefits"
+      }
+    },
+    "section4": {
+      "title": "Choose Your Trading Mode",
+      "subtitle": "Whether you are learning or looking to earn, we have you covered",
+      "beginner": {
+        "title": "Beginner Trader",
+        "virtualBalance": "$20,000 Virtual Balance",
+        "marketData": "Real-Time Market Data",
+        "noFinancialRisk": "No Financial Risk",
+        "knowledge": "From beginner to advanced, improve your trading knowledge",
+        "action": "Go to Demo Trading"
+      },
+      "trader": {
+        "title": "Experienced Trader",
+        "indicators": "Multiple indicators and alerts to identify opportunities precisely",
+        "bonus": "Exclusive bonuses and premium customer service",
+        "rebate": "Trading rebates on every order",
+        "protection": "Negative Balance Protection",
+        "action": "Start Trading"
+      },
+      "steps": {
+        "title": "Three Steps to Open an Account",
+        "openAccount": "Open an Account",
+        "register": {
+          "title": "Register and Open an Account",
+          "line1": "Create your account and complete identity verification,",
+          "line2": "and join traders around the world"
+        },
+        "deposit": {
+          "title": "Multiple Deposit Methods",
+          "line1": "Multiple deposit channels; from as little as $80",
+          "line2": "fund your first investment"
+        },
+        "trade": {
+          "title": "Start Trading",
+          "line1": "View real-time quotes and place an order with one click,",
+          "line2": "trade instantly and manage your portfolio with ease"
+        },
+        "h5title": "Three simple steps to start trading"
+      }
+    },
+    "section5": {
+      "title": "Macro Milestones",
+      "description1": "We always pursue excellence and continuously strive to provide our clients with quality trading services.",
+      "description2": "The Macro brand is honored to receive awards from renowned industry organizations, recognizing our team's dedication and commitment to clients.",
+      "globalClients": "New Global Clients",
+      "viewReviews": "View Reviews",
+      "awardsTitle": "Awards and Honors",
+      "awards": [
+        {
+          "title": "2026 Global Best Broker",
+          "description": "Global Broker of the Year 2026"
+        },
+        {
+          "title": "2026 Most Trusted Forex Broker",
+          "description": "Most Trusted FX Broker 2026"
+        },
+        {
+          "title": "2026 Best Trade Execution Venue",
+          "description": "Best Execution Venue 2026"
+        },
+        {
+          "title": "2025 Global Best Broker",
+          "description": "Global FX Broker of the Year 2025"
+        },
+        {
+          "title": "2025 Most Transparent Forex Broker",
+          "description": "Most Transparent FX Broker 2025"
+        },
+        {
+          "title": "2025 Best Multi-Asset Trading Platform",
+          "description": "Best Trading Execution 2025"
+        },
+        {
+          "title": "2024 Global Best Forex Broker",
+          "description": "Global FX Broker of the Year 2024"
+        },
+        {
+          "title": "2024 Most Trusted Broker",
+          "description": "Most Trusted Broker 2024"
+        },
+        {
+          "title": "2024 Best Mobile Trading App",
+          "description": "Best Mobile Trading App 2024"
+        },
+        {
+          "title": "2023 Best Trade Execution",
+          "description": "Best Trading Execution 2023"
+        },
+        {
+          "title": "2023 Best Customer Support",
+          "description": "Best Customer Support 2023"
+        },
+        {
+          "title": "2021 Global Best Forex Broker",
+          "description": "Global FX Broker of the Year 2021"
+        },
+        {
+          "title": "2021 Best ECN Forex Broker",
+          "description": "Best ECN Broker 2021"
+        },
+        {
+          "title": "2021 Best FinTech Provider",
+          "description": "Best FinTech Provider 2021"
+        },
+        {
+          "title": "2019 Best Global Retail Broker",
+          "description": "Best Global Retail Broker 2019"
+        },
+        {
+          "title": "2019 Best Trading Software",
+          "description": "Best Trading Software 2019"
+        },
+        {
+          "title": "2019 Best Broker in Emerging Markets",
+          "description": "Best Broker in Emerging Markets 2019"
+        }
+      ]
+    },
+    "section6": {
+      "title": "Top Global Regulation and Fund Security",
+      "licenseType": "license",
+      "hkgx": {
+        "country": "Hong Kong · HKGX",
+        "license": "AA 229",
+        "description": "Hong Kong HKGX Precious Metals Trading License (AGN)"
+      },
+      "asic": {
+        "country": "Australia · ASIC",
+        "license": "363972",
+        "description": "Australian ASIC Full License (MM)"
+      },
+      "fsa": {
+        "country": "Seychelles · FSA",
+        "license": "SD232",
+        "description": "Seychelles FSA Derivatives Trading License (EP)"
+      },
+      "fspr": {
+        "country": "New Zealand · FSPR",
+        "license": "1010807",
+        "description": "FSPR General Financial License (GF)"
+      }
+    },
+    "section7": {
+      "title": "Start Your Trading Journey",
+      "line1": "Create an account and explore popular assets. We protect your funds with top-tier security while offering industry-leading low fees.",
+      "startTrading": "Start Trading",
+      "demoTrading": "Try Demo Trading"
+    }
+  },
+  "agreement": {
+    "title": "Agreements & Disclosures",
+    "description": "Please carefully read the following legal documents to understand your rights and obligations.",
+    "tabs": {
+      "user": "User Agreement",
+      "privacy": "Privacy Policy",
+      "risk": "Risk Disclosure",
+      "product": "Product Disclosure"
+    },
+    "updatedAt": "Last updated:",
+    "effectiveAt": "Effective date:"
+  },
+  "downloadApp": {
+    "hero": {
+      "title": "Download the Macro APP",
+      "description": "Access the platform conveniently on mobile. Scan to get the official installer for Android and iOS—secure, stable, and fast.",
+      "scan": "Scan to Download"
+    },
+    "details": {
+      "title": "Every Detail, Carefully Crafted",
+      "items": {
+        "live": {
+          "title": "View Live Activity",
+          "description": "Complete, transparent fund details for easier account review"
+        },
+        "products": {
+          "title": "Multi-Asset Trading",
+          "description": "Trade popular forex, gold, index and stock products across global markets with one account."
+        },
+        "platform": {
+          "title": "All-in-One Trading",
+          "description": "Millisecond-level synchronization of funds and positions, with quotes, orders and asset management in one place"
+        },
+        "accounts": {
+          "title": "Multi-Account Management",
+          "description": "Switch between multiple trading accounts with one click and view balances across accounts seamlessly."
+        }
+      }
+    },
+    "features": {
+      "title": "Trade More Efficiently",
+      "items": {
+        "quotes": {
+          "title": "Real-Time Global Quotes",
+          "line1": "Second-level quotes for gold, silver, forex, indices and cryptocurrencies,",
+          "line2": "with professional charts and 20+ technical indicators.",
+          "h5Description": "Second-level quotes for gold, silver, forex, indices and cryptocurrencies, with professional charts and 20+ technical indicators."
+        },
+        "execution": {
+          "title": "Millisecond Execution",
+          "line1": "Dedicated servers deliver an average order execution time of",
+          "line2": "0.03 seconds, with lower slippage and controlled access during volatile markets.",
+          "h5Description": "Dedicated servers deliver an average order execution time of 0.03 seconds, with lower slippage and controlled access during volatile markets."
+        },
+        "support": {
+          "title": "Dedicated Support",
+          "line1": "24/7 one-on-one customer support",
+          "line2": "with fast responses to your trading and funding questions.",
+          "h5Description": "24/7 one-on-one customer support with fast responses to your trading and funding questions."
+        },
+        "deposit": {
+          "title": "Flexible Deposits and Withdrawals",
+          "line1": "Flexible, transparent deposits and withdrawals",
+          "line2": "keep you informed of fund movements at all times.",
+          "h5Description": "Flexible, transparent deposits and withdrawals keep you informed of fund movements at all times."
+        },
+        "news": {
+          "title": "Market News Alerts",
+          "line1": "Real-time global financial news, economic calendars and",
+          "line2": "institutional insights, with major data updates delivered instantly.",
+          "h5Description": "Real-time global financial news, economic calendars and institutional insights, with major data updates delivered instantly."
+        },
+        "demo": {
+          "title": "Risk-Free Demo Account",
+          "line1": "Open a demo account with one click and practice with virtual funds",
+          "line2": "before trading live—perfect for beginners.",
+          "h5Description": "Open a demo account with one click and practice with virtual funds before trading live—perfect for beginners."
+        }
+      }
+    },
+    "benefits": {
+      "title": "Enjoy More in the Rewards Center",
+      "h5title": "Exclusive Rewards for Your Trading Journey",
+      "first": {
+        "title": "Welcome Deposit Reward",
+        "line1": "Deposit and receive",
+        "line2": "200%",
+        "highlight": "Trading Bonus",
+        "description": "New users can receive a trading bonus of up to 200% on their first deposit. The bonus may be used for trading or margin, and profits may be withdrawn after meeting the required trading volume.",
+        "point1": "Instant credit after first deposit",
+        "point2": "May be used as margin",
+        "point3": "Withdrawable profits",
+        "action": "Download to Claim the Deposit Reward"
+      },
+      "invite": {
+        "line1": "Invite Friends and Earn",
+        "highlight": "$30",
+        "description": "Invite friends to register and deposit using your unique app referral code to earn $30 per qualifying referral, with no upper limit."
+      },
+      "loss": {
+        "highlight": "20%",
+        "title": " Monthly Loss Rebate",
+        "description": "Eligible users receive an automatic monthly rebate equal to 20% of net losses, settled each month."
+      },
+      "disclaimer": "Benefits and reward rules shown here are subject to the full terms of the applicable promotion. Promotional information is for marketing purposes only and does not constitute investment advice, a trading recommendation or a return guarantee."
+    },
+    "final": {
+      "title": "Download Now and Start Your Global Trading Journey",
+      "description": "Trusted by more than 2 million users worldwide. Register to receive rewards and practice risk-free with a demo account. Available on iOS and Android, wherever you are."
+    }
+  },
+  "analyze": {
+    "title": "Global Analysts",
+    "description": "Bringing together global perspectives and delivering professional insights",
+    "personAlt": "Analyst portrait",
+    "stats": {
+      "experience": {
+        "value": "22 years",
+        "label": "Cross-market research experience"
+      },
+      "subscribers": {
+        "value": "500K+",
+        "label": "Professional firms and investor subscribers"
+      },
+      "reports": {
+        "value": "120+",
+        "label": "In-depth reports published"
+      }
+    },
+    "dailyColumn": "Daily Column",
+    "disclaimer": "*The content in this column is for market research and informational purposes only and does not constitute investment advice.",
+    "subscribe": {
+      "title": "Subscribe for Insights",
+      "description": "Receive same-day updates on major data and policy events directly in the app",
+      "action": "Open a Free Account"
+    }
+  },
+  "antiFraud": {
+    "copy": {
+      "unsupported": "Clipboard copying is not supported in this environment",
+      "success": "Copied successfully",
+      "error": "Copy failed. Please copy manually.",
+      "errorLog": "Failed to copy content"
+    },
+    "hero": {
+      "title": "Stay Alert to Fraud and Protect Your Funds",
+      "description": "Protecting your funds is our top priority. Please read the following guide carefully, remain vigilant, and learn to identify and prevent common financial scams."
+    },
+    "statement": {
+      "title": "Official Statement",
+      "description": "Macro officially reminds all investors to remain vigilant.",
+      "heading": "Macro Official Declaration",
+      "item1Prefix": "1.Macro",
+      "item1Highlight": "does not provide guided trading or managed investment services in any form.",
+      "item1Suffix": "All trades are independently decided and completed by clients.",
+      "item2Prefix": "2.Macro",
+      "item2Highlight": "does not operate any WeChat or QQ trading groups or managed-account organizations.",
+      "item2Suffix": "It also has no branches or authorized agency operators.",
+      "item3Prefix": "3.Macro contacts clients only through ",
+      "item3Highlight": "official channels ",
+      "item3Suffix": "and never initiates contact through private social accounts.",
+      "item4Prefix": "4.If you have questions, verify the company's legitimacy through the ",
+      "item4Highlight": "official channels ",
+      "item4Suffix": "listed on this page to avoid scams and financial losses.",
+      "item5Prefix": "5.To protect its reputation and clients' rights, Macro has taken legal action against impersonation platforms.",
+      "item5Highlight": " Clients are welcome to report suspicious activity ",
+      "item5Suffix": "and help maintain a trustworthy trading environment."
+    },
+    "methods": {
+      "title": "Fraud Identification: Four Common Scam Methods",
+      "description": "Remember these tactics and verify all similar situations through official channels.",
+      "items": {
+        "customer": {
+          "title": "Impersonated Customer Support",
+          "description": "Fraudsters impersonate Macro support staff and claim that an account is abnormal or needs a fee to be unfrozen.",
+          "notice": "Official customer support will never request passwords or ask you to transfer funds to personal accounts."
+        },
+        "app": {
+          "title": "Fake Apps and Phishing Websites",
+          "description": "Imitation Macro apps or websites are used to encourage downloads and deposits.",
+          "notice": "Only download the app through the official website and always verify the domain name."
+        },
+        "signals": {
+          "title": "Signal and Copy-Trading Scams",
+          "description": "Self-described mentors or analysts promise guaranteed or risk-free profits to lure users to fake platforms.",
+          "notice": "Macro does not provide managed trading or guaranteed-return services."
+        },
+        "yield": {
+          "title": "High-Return Bait",
+          "description": "Offers of deposit rebates, internal channels or task-based earning are used to attract victims.",
+          "notice": "Any request to transfer funds outside official designated channels is fraudulent."
+        }
+      }
+    },
+    "channels": {
+      "title": "Use Official Channels",
+      "description": "If you encounter suspicious information, verify it through the official channels below.",
+      "uniquenessTitle": "Official Channel Statement",
+      "uniquenessDescription": "Macro is an officially operated platform and has never authorized any third party or individual to open accounts or provide financial trading agency services on its behalf. Any “Macro-related service” offered outside official channels is illegal and unrelated to Macro. Please verify carefully.",
+      "website": {
+        "title": "Official Website",
+        "action": "Copy"
+      },
+      "service": {
+        "title": "Official Support",
+        "description": "24-hour online support",
+        "action": "Contact Support"
+      },
+      "email": {
+        "title": "Official Contact",
+        "action": "Copy Email"
+      },
+      "rulePrefix": "Anti-fraud rule: ",
+      "ruleHighlight": "Do not trust, transfer, or disclose.",
+      "securityHighlight": "Verification codes are account passwords.",
+      "securityDescription": "Never share them with anyone. Requests for transfers based on account security checks, fund verification or unfreezing fees are scams.",
+      "warningHighlight": "Macro",
+      "warningDescription": " will never ask you to transfer funds to a personal account under any name."
+    }
+  },
+  "flash": {
+    "title": "Market News",
+    "description": "Professional market interpretation to assist in trading decisions.",
+    "recommended": "Popular Articles"
+  },
+  "helpPage": {
+    "title": "Help Center",
+    "subtitle": "The Help Center will answer various questions you may encounter during your use",
+    "searchPlaceholder": "Search keywords",
+    "search": "search",
+    "categories": {
+      "download": "Download & Installation",
+      "account": "Account",
+      "deposit": "Deposits & Withdrawals",
+      "trading": "Trading",
+      "promo": "Promotion Rules",
+      "other": "Other"
+    },
+    "faqTitle": "Frequently Asked Questions",
+    "total": "A total of {total} suggestions",
+    "noSearch": "No content found related to '{empty}'"
+  },
+  "helpAccount": {
+    "breadcrumb": {
+      "academy": "Macro Academy/",
+      "account": "Account"
+    },
+    "title": "Account",
+    "description": "Common questions about registration, login, password recovery and account security",
+    "searchPlaceholder": "Search keywords",
+    "search": "Search",
+    "faqCount": "{count} frequently asked questions"
+  },
+  "detailPage": {
+    "breadcrumb": {
+      "home": "Home/",
+      "academy": "Macro Academy/",
+      "support": "Trading Support/",
+      "article": "Article"
+    },
+    "published": "Published:",
+    "updated": "Updated:",
+    "previous": "Previous",
+    "next": "Next",
+    "none": "None"
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "description": "We provide 24/7 high-quality multilingual support and respond to your needs at any time. Please contact us through the options below.",
+    "submitSuccess": "Submitted successfully. We expect to respond within one business day.",
+    "phone": {
+      "title": "Phone",
+      "label": "Consultation Hotline"
+    },
+    "email": {
+      "title": "Email",
+      "service": "Service Email",
+      "official": "Official Email"
+    },
+    "chat": {
+      "title": "Live Chat",
+      "label": "Start a Conversation"
+    },
+    "form": {
+      "title": "Leave a Message",
+      "nameLabel": "*Name",
+      "namePlaceholder": "Enter your name",
+      "nameWarning": "Please enter your name",
+      "phoneLabel": "*Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "phoneWarning": "Please enter a valid phone number",
+      "emailLabel": "*Email",
+      "emailPlaceholder": "Enter your email",
+      "emailWarning": "Please enter a valid email",
+      "issueLabel": "*Message",
+      "issuePlaceholder": "Enter your inquiry, and we will reply as soon as possible",
+      "issueWarning": "Please enter a message between 10 and 500 characters",
+      "submit": "Submit",
+      "confirm": "Confirm"
+    },
+    "s3title": "Choose the contact information\nthat suits you",
+    "s3leftdesc": "We will reply to you as soon as possible",
+    "s3rightdesc": "Please leave your contact information and consultation content, and we will reply to you as soon as possible"
+  },
+  "videoPage": {
+    "title": "Video teaching",
+    "description": "Structured beginner-friendly videos to help you master practical trading skills",
+    "viewMore": "View More",
+    "desc": "Cutting edge insights, visual interpretation",
+    "all": "all"
+  },
+  "videoText": {
+    "breadcrumb": {
+      "home": "Home/",
+      "videos": "Video Tutorials/",
+      "article": "Article"
+    },
+    "published": "Published:",
+    "previous": "Previous",
+    "next": "Next",
+    "none": "None"
+  },
+  "noticePage": {
+    "title": "Macro Notices & Announcements",
+    "description": "Stay informed about platform updates, system maintenance, promotions, news and product releases",
+    "all": "All",
+    "search": "Search"
+  },
+  "newsPage": {
+    "title": "Industry News",
+    "description": "Global market updates, economic data insights and in-depth industry analysis",
+    "featured": {
+      "tag": "Latest News"
+    },
+    "all": "All",
+    "other": "Other",
+    "join": {
+      "title": "Join Macro",
+      "description": "Register to receive a newcomer package and enjoy millisecond-level trading",
+      "action": "Register"
+    },
+    "popular": "Popular Reading",
+    "hotProducts": "Popular Products"
+  },
+  "mt5Page": {
+    "download": "Download MT5",
+    "hero": {
+      "title": "MT5 Mobile Download",
+      "description": "Access the platform conveniently on mobile. Scan to get the official installer for Android and iOS—secure, stable and fast.",
+      "note": "*Use your phone camera to scan the QR code.",
+      "compatible": "Macro MT5 is available for",
+      "andIos": "and iOS"
+    },
+    "mac": {
+      "title": "MT5 for Mac",
+      "description": "Fully compatible with all trading tools in the Windows version, with a consistent interface and seamless cross-device switching.",
+      "features": [
+        "Compatible with all Mac devices and easy to install",
+        "Native macOS experience with 30+ technical indicators and multi-window chart layouts",
+        "The same interface, without relearning how to trade on another device",
+        "Built-in economic calendar and DOM order flow analysis",
+        "Six pending order types and one-click trading"
+      ]
+    },
+    "desktop": {
+      "title": "MT5 Desktop",
+      "description": "21 timeframes, 80+ technical indicators, market depth and multi-asset trading on the most powerful forex and CFD platform.",
+      "features": [
+        "21 timeframes with freely distributed charts",
+        "80+ technical indicators and 44 analytical tools",
+        "Real-time buy and sell prices through Market Depth (DOM)",
+        "Economic calendar and 24/7 virtual hosting",
+        "Full-featured Windows terminal",
+        "Support for Expert Advisors and custom indicators",
+        "Millisecond execution and historical data backtesting"
+      ]
+    },
+    "platform": {
+      "title": "Download MetaTrader 5",
+      "description": "Available for PC, web browsers, smartphones and tablets",
+      "macos": "Download for macOS",
+      "appleScan": "Scan and install from the App Store",
+      "googleScan": "Scan and install from Google Play",
+      "huaweiScan": "Scan and install from Huawei AppGallery"
+    },
+    "features": {
+      "title": "Professional and Comprehensive Technical Analysis",
+      "items": {
+        "indicators": {
+          "title": "30 Technical Indicators",
+          "description": "Built-in access to 30 mainstream technical indicators, with customizable parameters and support for multiple chart types."
+        },
+        "touch": {
+          "title": "Touch Chart Controls",
+          "description": "Pinch to zoom and swipe to browse, or draw directly on charts using touch gestures."
+        },
+        "history": {
+          "title": "Complete Trading History",
+          "description": "Quickly filter history by time, product or order status for effective trade reviews."
+        },
+        "oneClick": {
+          "title": "One-Click Trading",
+          "description": "Place orders directly when the opportunity appears, without extra confirmation steps.",
+          "h5Description": "Seize the moment and place orders directly. Skip unnecessary confirmation steps, act faster and never miss an ideal entry point."
+        },
+        "news": {
+          "title": "News and Insights",
+          "description": "Aggregate global financial news and in-depth insights 24/7 to track market movements and major fundamentals."
+        },
+        "tools": {
+          "title": "24 Analytical Tools",
+          "description": "Use trend lines, channels, Fibonacci tools and more to build personalized trading strategies."
+        }
+      }
+    }
+  },
+  "invitePage": {
+    "hero": {
+      "title": "Macro Global Partner Invitation Program",
+      "description": "Find more partners and build a transparent, secure and convenient trading environment together.",
+      "action": "Join and Earn Commission"
+    },
+    "stats": {
+      "partners": "Global Partners",
+      "countries": "Countries and Regions",
+      "rewards": "Rewards Paid"
+    },
+    "how": {
+      "title": "How It Works",
+      "share": {
+        "title": "Share Your Link",
+        "description": "Generate your unique referral link and share it with friends through social media, chat tools or email"
+      },
+      "register": {
+        "title": "Friends Register and Trade",
+        "description": "When a friend registers through your link and completes their first qualifying trade, you receive the invitation reward"
+      },
+      "commission": {
+        "title": "Earn Commission Continuously",
+        "description": "You receive rebate rewards whenever your friends close trades; the more you refer, the more you can earn"
+      }
+    },
+    "rewards": {
+      "title": "Reward Details",
+      "perPerson": " / person",
+      "perLot": " / lot",
+      "invite": {
+        "title": "Friend Invitation Reward",
+        "description": "Friends receive the reward immediately after registering and completing 0.5 lots of trading volume."
+      },
+      "level1": {
+        "title": "Level 1 Trading Rebate",
+        "description": "Earn a rebate whenever a referred friend closes one lot of trading."
+      },
+      "level2": {
+        "title": "Level 2 Trading Rebate",
+        "description": "Earn a rebate whenever a second-level friend closes one lot of trading."
+      },
+      "self": {
+        "title": "Self-Trading Reward",
+        "description": "Partners receive an additional cash reward for each lot they trade"
+      }
+    },
+    "calculator": {
+      "title": "Monthly Earnings Calculator",
+      "description": "Earn $30 per invite, trading rebates based on qualifying volume and additional rewards for your own trades",
+      "invites": "Invited Friends (per month)",
+      "level1": "Level 1 Trading Volume (lots/month)",
+      "level2": "Level 2 Trading Volume (lots/month)",
+      "self": "Your Trading Volume (lots/month)",
+      "placeholderLots": "Enter lots",
+      "placeholderPeople": "Enter number of people",
+      "result": "Estimated Monthly Earnings:",
+      "action": "Calculate Earnings",
+      "note": "*This estimate is for reference only. Actual rewards are based on trading data generated during the month."
+    },
+    "rules": {
+      "title": "Referral Program",
+      "overview": {
+        "title": "1. Program Overview",
+        "description": "Earn cash rewards for inviting friends and receive rebates from first- and second-level friend trading, plus rewards for your own trades. Rewards are automatically credited to the cash account."
+      },
+      "friend": {
+        "title": "2. Friend Rewards",
+        "description1": "1. Friends register through your invitation link or code and become your referred friends.",
+        "description2": "2. The $30 reward is credited after the friend has closed at least 0.5 qualifying lots."
+      },
+      "commission": {
+        "title": "3. Trading Rebates",
+        "description1": "1. Level 1 rebate: $7 per qualifying lot.",
+        "description2": "2. Level 2 rebate: $2 per qualifying lot.",
+        "description3": "3. Excellent Partner reward: in a month with new qualifying friends who have deposited and traded, the partner receives $2 for each qualifying lot traded.",
+        "description4": "4. Qualifying trades must remain open for at least 15 minutes and be closed; trades that do not meet this requirement are excluded."
+      },
+      "settlement": {
+        "title": "4. Settlement and Credit",
+        "description1": "1. Self-trading rewards and first- and second-level trading rebates are settled on the second business day after closing and recorded as reward transactions.",
+        "description2": "2. Settled rewards are automatically credited to the user's cash account within 24 hours.",
+        "description3": "3. Contact customer support if you have questions about reward calculations or crediting."
+      },
+      "notice": {
+        "title": "5. Important Notes",
+        "description1": "1. Rewards apply only to qualifying compliant trades. Pending, cancelled, sub-15-minute or abnormal trades are excluded.",
+        "description2": "2. Participation is valid only through official invitation links or codes. Registrations through private forwarding or unofficial channels are excluded.",
+        "description3": "3. First- and second-level relationships are determined by system binding records. Trades before successful binding are not retrospectively rewarded.",
+        "description4": "4. Settlement follows fixed timelines. Holidays and system maintenance may cause delays; manual expedited settlement is unavailable."
+      },
+      "risk": {
+        "title": "6. Risk Disclosure",
+        "description1": "1. Wash trading, arbitrage, bulk registration, false trading and volume manipulation are prohibited. Confirmed violations result in reward cancellation and recovery, and may lead to account suspension.",
+        "description2": "2. Malicious marketing and inducement to register or trade are prohibited. Violating users may lose participation eligibility.",
+        "description3": "3. The platform reserves final interpretation rights and may adjust rules or reward data in cases of loopholes or abnormal data.",
+        "description4": "4. Trading involves market risk. Referral rewards are promotional benefits and do not constitute investment advice, a profit commitment or a guarantee."
+      }
+    },
+    "final": {
+      "line1": "Download the APP Now",
+      "line2": "Get Your",
+      "highlight": "Exclusive Invitation Link",
+      "action": "Join and Earn Commission"
+    }
+  },
+  "awards": {
+    "hero": {
+      "title": "Macro Awards & Honors",
+      "description": "Macro pursues excellence and strives to provide clients with quality trading services. It is honored to receive recognition from authoritative industry organizations, affirming our team's continued efforts and commitment to clients.",
+      "rating": "Macro earned a top WikiFX rating of 9.23"
+    },
+    "historyTitle": "Award History",
+    "items": {
+      "2026_1": "2026 Global Broker of the Year",
+      "2026_2": "2026 Most Trusted Forex Broker",
+      "2026_3": "2026 Best Multi-Asset Trading Platform",
+      "2026_4": "2026 Best Execution Venue",
+      "2026_5": "2026 Best Social and Copy Trading Platform",
+      "2026_6": "2026 Overall Best-in-Class Platform",
+      "2026_7": "2026 Most Transparent and Low-Spread Broker",
+      "2026_8": "2026 Best B2B, Liquidity and Technology Solutions Provider",
+      "2025_1": "2025 Global Broker of the Year",
+      "2025_2": "2025 Most Transparent Forex Broker",
+      "2025_3": "2025 Best Multi-Asset Trading Platform",
+      "2025_4": "2025 Best Trading Execution Experience",
+      "2025_5": "2025 Best B2B and Broker Technology Provider",
+      "2024_1": "2024 Global Best Forex Broker",
+      "2024_2": "2024 Most Trusted Broker",
+      "2024_3": "2024 Best Mobile Trading App",
+      "2024_4": "2024 Best B2B Liquidity Provider",
+      "2023_1": "2023 Best Multi-Asset Trading Platform",
+      "2023_2": "2023 Best Social and Copy Trading Platform",
+      "2023_3": "2023 Best Trading Execution",
+      "2023_4": "2023 Best Customer Support",
+      "2021_1": "2021 Global Best Forex Broker",
+      "2021_2": "2021 Best ECN Forex Broker",
+      "2021_3": "2021 Best Low-Spread Broker",
+      "2021_4": "2021 Best FinTech Provider",
+      "2019_1": "2019 Best Global Retail Broker",
+      "2019_2": "2019 Best Trading Software",
+      "2019_3": "2019 Best Broker in Emerging Markets"
+    },
+    "advantages": {
+      "title": "Macro Core Advantages",
+      "cost": {
+        "title": "Ultra-Low Trading Costs",
+        "description": "0% trading commissions and highly competitive spreads."
+      },
+      "leverage": {
+        "title": "Multiple Leverage Options",
+        "description": "Flexible position settings help maximize capital efficiency and potential returns."
+      },
+      "compliance": {
+        "title": "Strict Regulatory Operations",
+        "description": "Fully segregated custody mechanisms safeguard your assets."
+      },
+      "products": {
+        "title": "100+ Popular Trading Products",
+        "description": "Forex, precious metals, commodities and indices for 24-hour market access."
+      }
+    }
+  },
+  "calendar": {
+    "weekdays": {
+      "long": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "short": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ]
+    },
+    "title": "Economic Calendar",
+    "tag1": "Data",
+    "tag2": "Events",
+    "tag3": "Holidays",
+    "backNow": "Back to Today",
+    "important": "Important Only",
+    "prev": "Previous Week",
+    "next": "Next Week",
+    "time": "Time",
+    "country": "Country",
+    "eventContent": "Data",
+    "important1": "Importance",
+    "selectDate": "Select Date",
+    "market": "Market",
+    "festival": "Holiday Name",
+    "arrangement": "Market Schedule",
+    "previous": "Previous",
+    "consensus": "Forecast",
+    "actual": "Actual",
+    "affectStatus": "Bullish & Bearish"
+  },
+  "about": {
+    "title": "About Macro",
+    "description": "A professional investment group focused on global financial services, with a network spanning key regions worldwide and safeguarding client funds and trading security.",
+    "stats": {
+      "clients": {
+        "value": "5",
+        "unit": "M+",
+        "title": "Global Clients"
+      },
+      "orders": {
+        "value": "600",
+        "unit": "M+",
+        "title": "Cumulative Orders"
+      },
+      "volume": {
+        "value": "100",
+        "unit": "M+",
+        "title": "Trading Volume"
+      }
+    },
+    "honors": {
+      "title": "Annual Honors",
+      "description1": "The Macro brand remains committed to excellence and is dedicated to creating a superior multi-asset trading experience for investors worldwide, supported by advanced platform technology, premium trade execution and extensive industry expertise.",
+      "description2": "The brand also earned multiple major 2026 awards, including Global Broker of the Year and Most Trusted FX Broker.",
+      "awards": [
+        {
+          "title": "2026 Global Broker of the Year"
+        },
+        {
+          "title": "2026 Most Trusted Forex Broker"
+        },
+        {
+          "title": "2026 Best Execution Venue"
+        },
+        {
+          "title": "2026 Best Low-Spread and Transparent Broker"
+        },
+        {
+          "title": "Best Multi-Asset Trading Platform"
+        },
+        {
+          "title": "Best Social and Copy Trading Platform"
+        },
+        {
+          "title": "Overall Best-in-Class Platform"
+        },
+        {
+          "title": "Best B2B, Liquidity and Technology Solutions Provider"
+        }
+      ]
+    },
+    "regulation": {
+      "title": "Authoritative Regulation",
+      "description": "Strictly adheres to international compliance standards with multiple authoritative regulatory protections.",
+      "rating": "Macro has earned a top WikiFX rating of 9.23",
+      "licenseType": "License",
+      "hkgx": {
+        "country": "Hong Kong · HKGX",
+        "license": "AA 229",
+        "description": "Hong Kong HKGX Precious Metals Trading License (AGN)"
+      },
+      "asic": {
+        "country": "Australia · ASIC",
+        "license": "363972",
+        "description": "Australian ASIC Full License (MM)"
+      },
+      "fsa": {
+        "country": "Seychelles · FSA",
+        "license": "SD232",
+        "description": "Seychelles FSA Derivatives Trading License (EP)"
+      },
+      "fspr": {
+        "country": "New Zealand · FSPR",
+        "license": "1010807",
+        "description": "FSPR General Financial License (GF)"
+      }
+    },
+    "protection": {
+      "title": "Comprehensive Trading Protection",
+      "description": "Macro uses industry-leading technology and risk management to build a strong security framework, helping you trade with confidence even in extreme market conditions.",
+      "items": {
+        "funds": {
+          "title": "Segregated Funds",
+          "description": "All segregated funds are held with internationally reputable Tier-1 commercial banks."
+        },
+        "security": {
+          "title": "Technical Security",
+          "description": "Bank-level encryption and privacy protection safeguard every transaction and your account privacy around the clock."
+        },
+        "balance": {
+          "title": "Negative Balance Protection",
+          "description": "Macro provides negative balance protection across its services, ensuring losses never exceed invested capital."
+        },
+        "signals": {
+          "title": "TC Intelligent Trading Signals",
+          "description": "Authoritative Trading Central (TC) technical analysis helps identify buying and selling opportunities."
+        },
+        "indicators": {
+          "title": "Exclusive Trading Indicators",
+          "description": "The platform offers a range of proprietary technical indicators for in-depth market trend insights."
+        },
+        "support": {
+          "title": "24/7 Customer Support",
+          "description": "Round-the-clock multilingual support with fast, one-on-one assistance from a professional team."
+        }
+      }
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "We provide 24/7 high-quality multilingual support and respond to your needs at any time. Please contact us through the options below.",
+      "phone": "Customer Service Phone",
+      "email": "Customer Service Email"
+    }
+  },
+  "breadcrumbs": {
+    "mainText": "Main Text"
+  },
+  "academy": {
+    "title": "Macro Academy",
+    "desc": "Gathering practical guides and real-world strategies to create a one-stop, systematic investment and trading learning center for you.",
+    "hotTitle": "Popular Picks",
+    "read": "Read Now",
+    "look": "View All",
+    "bannerTitle": "Trading Basics",
+    "bannerDesc": "Essential core concepts and operational logic for beginners",
+    "bannerTitle1": "Trading Strategies",
+    "bannerDesc1": "Systematic rules to support rational decision-making",
+    "bannerTitle2": "User Guide",
+    "bannerDesc2": "Quickly get started with platform operations"
+  },
+  "guide": {
+    "information": "Information"
+  },
+  "alt": {
+    "macro": "macro官网"
+  }
+}

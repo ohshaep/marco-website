@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  padding: 0 !important;
+  background-color: #fff;
+  color: #fff;
+  font-size: 16rem;
+  font-family:
+    'PingFang SC',
+    'PingFang TC',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Noto Sans SC',
+    'Noto Sans TC',
+    'Microsoft YaHei',
+    'Microsoft JhengHei',
+    sans-serif !important;
+  /* --font-bold: 'SourceHanSansCN-Bold', sans-serif;
+  --font-extraLight: 'SourceHanSansCN-ExtraLight', sans-serif;
+  --font-heavy: 'SourceHanSansCN-Heavy', sans-serif;
+  --font-light: 'SourceHanSansCN-Light', sans-serif;
+  --font-medium: 'SourceHanSansCN-Medium', sans-serif;
+  --font-normal: 'SourceHanSansCN-Normal', sans-serif;
+  --font-regular: 'SourceHanSansCN-Regular', sans-serif; */
+}
+img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+button {
+  border: unset;
+  background-color: unset;
+}
+
+.iconfont {
+  line-height: calc(1 / 1) !important;
+  display: inline-block;
+}
+
+.clip {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.clip-1 {
+  display: -webkit-box; /* 必须 */
+  -webkit-box-orient: vertical; /* 必须 */
+  -webkit-line-clamp: 1; /* 重点：限制显示的行数，比如 3 行 */
+  overflow: hidden; /* 必须：超出隐藏 */
+  text-overflow: ellipsis; /* 必须：超出部分显示省略号 */
+}
+.clip-2 {
+  display: -webkit-box; /* 必须 */
+  -webkit-box-orient: vertical; /* 必须 */
+  -webkit-line-clamp: 2; /* 重点：限制显示的行数，比如 3 行 */
+  overflow: hidden; /* 必须：超出隐藏 */
+  text-overflow: ellipsis; /* 必须：超出部分显示省略号 */
+}
+.clip-3 {
+  display: -webkit-box; /* 必须 */
+  -webkit-box-orient: vertical; /* 必须 */
+  -webkit-line-clamp: 3; /* 重点：限制显示的行数，比如 3 行 */
+  overflow: hidden; /* 必须：超出隐藏 */
+  text-overflow: ellipsis; /* 必须：超出部分显示省略号 */
+}
+.clip-4 {
+  display: -webkit-box; /* 必须 */
+  -webkit-box-orient: vertical; /* 必须 */
+  -webkit-line-clamp: 4; /* 重点：限制显示的行数，比如 3 行 */
+  overflow: hidden; /* 必须：超出隐藏 */
+  text-overflow: ellipsis; /* 必须：超出部分显示省略号 */
+}
+.clip-5 {
+  display: -webkit-box; /* 必须 */
+  -webkit-box-orient: vertical; /* 必须 */
+  -webkit-line-clamp: 5; /* 重点：限制显示的行数，比如 3 行 */
+  overflow: hidden; /* 必须：超出隐藏 */
+  text-overflow: ellipsis; /* 必须：超出部分显示省略号 */
+}
+
+.el-loading-mask {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(5px) !important;
+}
+#aliyunCaptcha-window-popup img {
+  width: unset;
+}
